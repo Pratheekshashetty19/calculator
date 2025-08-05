@@ -1,0 +1,59 @@
+body{
+    background-image: url('scenery.webp');
+}
+.calc{
+     margin: 100px 600px;
+     border:solid rgb(0, 0, 0);
+     border-width:5px;
+     width:250px;
+     height:300px;
+     padding: 10px;
+     background-color: #1E1E2F;
+     
+}
+button:hover{
+    background-color: #55556A;
+}
+.operator:hover{
+    background-color:#cc7200;
+
+}
+.numinput:hover{
+    background-color: #e8e8e8;
+}
+.calcbutn{
+   margin:2px;
+   padding:2px;
+
+}
+
+.numinput{
+    padding:4px;
+    text-align: right;
+    margin:3px;
+    border:solid #2E2E3E;
+    width:230px;
+    height: 30px;
+    font-size: larger ;
+    font-family: 'Roboto Mono', monospace;
+
+}
+
+
+
+button{
+    height:50px;
+    width:50px;
+    margin:3px;
+    border:solid grey;
+    background-color: #3C3C4F;
+    color:white;
+    font-size: larger;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.operator{
+    background-color:#FF9500 ;
+
+}
+
